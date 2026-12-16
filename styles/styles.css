@@ -203,3 +203,74 @@ h2 {
 p {
     color: white;
 }
+
+.junior {
+    text-align: center;
+    margin: 15px;
+}
+
+.lead {
+    text-align: center;
+    margin: 15px;
+}
+
+.client {
+    margin: 15px;
+    text-align: center;
+}
+
+.junior a {
+    background-color: #73cfff;
+    margin: 0 auto;
+    text-decoration: none;
+    color: #0b1026;
+    padding: 5px;
+    text-align: center;
+    border: #0b1026 5px solid;
+    border-radius: 25px;
+}
+
+.lead a {
+    background-color: #73cfff;
+    margin: 0 auto;
+    text-decoration: none;
+    color: #0b1026;
+    padding: 5px;
+    text-align: center;
+    border: #0b1026 5px solid;
+    border-radius: 25px;
+}
+
+.client a {
+    background-color: #73cfff;
+    margin: 0 auto;
+    text-decoration: none;
+    color: #0b1026;
+    padding: 5px;
+    text-align: center;
+    border: #0b1026 5px solid;
+    border-radius: 25px;
+}
+
+.junior a:hover {
+    background-color: #243f91;
+    color: #36d6d0;
+    box-shadow: #36d6d0 0px 0px 5px 3px;
+}
+
+.lead a:hover {
+    background-color: #243f91;
+    color: #36d6d0;
+    box-shadow: #36d6d0 0px 0px 5px 3px;
+}
+
+.client a:hover {
+    background-color: #243f91;
+    color: #36d6d0;
+    box-shadow: #36d6d0 0px 0px 5px 3px;
+}
+
+.reflection {
+    margin: 15px;
+    text-align: center;
+}
